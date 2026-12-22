@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpotIt</string>
+    <string name="app_tagline">Never lose track of what matters.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_items">My Items</string>
+    <string name="nav_locations">Locations</string>
+    <string name="nav_reminders">Reminders</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Add</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_share">Share</string>
+    <string name="action_back">Back</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_done">Done</string>
+    <string name="action_move">Move</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="action_sync_now">Sync Now</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Remember Where Everything Lives</string>
+    <string name="onboarding_desc_1">Register passports, chargers, keys, medicines, and seasonal clothes with photos and exact storage spots.</string>
+    <string name="onboarding_title_2">Organize with Nested Locations</string>
+    <string name="onboarding_desc_2">Mirror your real home with hierarchy like Bedroom → Cupboard → Top Drawer so you always know the exact spot.</string>
+    <string name="onboarding_title_3">Add Voice Notes Offline</string>
+    <string name="onboarding_desc_3">Record a quick voice note directly onto any item—even without a photo or description—completely offline.</string>
+    <string name="onboarding_title_4">Smart QR Box Labels</string>
+    <string name="onboarding_desc_4">Generate printable QR labels for storage boxes. Scan any box to instantly see everything inside.</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">Good morning</string>
+    <string name="greeting_afternoon">Good afternoon</string>
+    <string name="greeting_evening">Good evening</string>
+    <string name="home_search_hint">Search items, locations, tags…</string>
+    <string name="home_stat_items">Total Items</string>
+    <string name="home_stat_categories">Categories</string>
+    <string name="home_stat_boxes">QR Boxes</string>
+    <string name="home_quick_add">Add Item</string>
+    <string name="home_scan_qr">Scan QR</string>
+    <string name="home_recent_items">Recently Added</string>
+    <string name="home_frequent_items">Frequently Accessed</string>
+    <string name="home_browse_categories">Browse by Category</string>
+    <string name="home_recent_locations">Recent Locations</string>
+    <string name="home_empty_title">Your home inventory is empty</string>
+    <string name="home_empty_desc">Tap \"Add Item\" to register your first belonging—passport, keys, charger, or anything you want to find fast.</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_pending_sync">%1$d pending sync</string>
+    <string name="home_offline_badge">Offline-ready</string>
+
+    <!-- Items -->
+    <string name="items_title">My Items</string>
+    <string name="items_empty_title">No items found</string>
+    <string name="items_empty_desc">Try another filter or add a new item to keep track of it.</string>
+    <string name="items_add_title">Add Item</string>
+    <string name="items_edit_title">Edit Item</string>
+    <string name="items_field_name">Item Name *</string>
+    <string name="items_field_name_hint">e.g. Passport, MacBook Charger</string>
+    <string name="items_field_category">Category *</string>
+    <string name="items_field_location">Storage Location</string>
+    <string name="items_field_box">Storage Box (Optional)</string>
+    <string name="items_field_description">Description (Optional)</string>
+    <string name="items_field_description_hint">e.g. Kept inside the blue folder</string>
+    <string name="items_field_tags">Tags (comma separated)</string>
+    <string name="items_field_tags_hint">travel, id, important</string>
+    <string name="items_photos_section">Photos (Optional)</string>
+    <string name="items_take_photo">Take Photo</string>
+    <string name="items_pick_photo">Pick Photo</string>
+    <string name="items_new_category">+ New Category</string>
+    <string name="items_no_location">No location assigned</string>
+    <string name="items_no_box">None</string>
+    <string name="items_error_name_required">Please enter an item name.</string>
+    <string name="items_error_category_required">Please choose a category.</string>
+    <string name="items_delete_title">Delete item?</string>
+    <string name="items_delete_message">\"%1$s\" and its attached photos and voice notes will be permanently removed.</string>
+    <string name="items_detail_title">Item Details</string>
+    <string name="items_date_added">Date Added</string>
+    <string name="items_last_updated">Last Updated</string>
+    <string name="items_location_path">Storage Location</string>
+    <string name="items_tags_label">Tags</string>
+    <string name="items_qr_label">Item QR Code</string>
+    <string name="items_no_description">No description added yet.</string>
+    <string name="items_voice_note_only_hint">You can save an item with just a name and a voice note—photo and description are optional.</string>
+    <string name="items_move_item">Move to Location</string>
+    <string name="items_set_reminder">Add Reminder</string>
+
+    <!-- Voice Notes -->
+    <string name="voice_notes_section">Voice Notes</string>
+    <string name="voice_note_record">Record Voice Note</string>
+    <string name="voice_note_recording">Recording…</string>
+    <string name="voice_note_stop">Stop</string>
+    <string name="voice_note_save">Save Note</string>
+    <string name="voice_note_discard">Discard</string>
+    <string name="voice_note_play">Play</string>
+    <string name="voice_note_pause">Pause</string>
+    <string name="voice_note_delete_title">Delete voice note?</string>
+    <string name="voice_note_delete_message">This audio recording will be permanently deleted from your device.</string>
+    <string name="voice_note_empty">No voice notes attached.</string>
+    <string name="voice_note_permission_title">Microphone Permission Needed</string>
+    <string name="voice_note_permission_desc">Allow microphone access to record voice notes offline. Your recordings stay privately on this device.</string>
+    <string name="voice_note_error_start">Could not start recording. Please try again.</string>
+    <string name="voice_note_error_play">Could not play this audio file.</string>
+    <string name="voice_note_label">Voice Note %1$d</string>
+    <string name="voice_note_saved">Voice note attached</string>
+    <string name="voice_note_pending">Ready to save with item</string>
+    <string name="voice_note_title_hint">Optional note title</string>
+
+    <!-- Categories -->
+    <string name="category_add_title">Create Category</string>
+    <string name="category_name_label">Category Name</string>
+    <string name="category_exists_error">A category with this name already exists.</string>
+    <string name="category_all">All</string>
+
+    <!-- Locations -->
+    <string name="locations_title">Storage Locations</string>
+    <string name="locations_add">Add Location</string>
+    <string name="locations_edit">Edit Location</string>
+    <string name="locations_name_label">Location Name</string>
+    <string name="locations_parent_label">Parent Location (Optional)</string>
+    <string name="locations_root_option">None (Top level)</string>
+    <string name="locations_empty_title">No storage locations yet</string>
+    <string name="locations_empty_desc">Create places like Home → Bedroom → Cupboard → Top Drawer to organize items.</string>
+    <string name="locations_delete_title">Delete location?</string>
+    <string name="locations_delete_message">Items inside \"%1$s\" will NOT be deleted; their location will be unassigned.</string>
+    <string name="locations_circular_error">A location cannot be moved inside itself or its sub-locations.</string>
+    <string name="locations_items_count">%1$d items</string>
+    <string name="locations_sublocations_label">Sub-locations</string>
+    <string name="locations_items_here">Items Stored Here</string>
+    <string name="locations_empty_items">No items stored in this location yet.</string>
+    <string name="locations_qr_boxes_action">Storage Boxes &amp; QR</string>
+
+    <!-- Search -->
+    <string name="search_title">Search</string>
+    <string name="search_hint">Search name, category, location, tags…</string>
+    <string name="search_recent">Recent Searches</string>
+    <string name="search_clear_history">Clear history</string>
+    <string name="search_suggestions">Suggestions</string>
+    <string name="search_sort_newest">Newest first</string>
+    <string name="search_sort_oldest">Oldest first</string>
+    <string name="search_sort_name_asc">Name (A–Z)</string>
+    <string name="search_sort_name_desc">Name (Z–A)</string>
+    <string name="search_filter_category">Category</string>
+    <string name="search_filter_location">Location</string>
+    <string name="search_no_results">No matching items found</string>
+    <string name="search_no_results_desc">Search works 100% offline across names, descriptions, tags, categories, and locations.</string>
+
+    <!-- QR Storage Boxes -->
+    <string name="qr_boxes_title">QR Storage Boxes</string>
+    <string name="qr_scan_title">Scan QR Label</string>
+    <string name="qr_create_box">Create Box</string>
+    <string name="qr_box_name">Box Name</string>
+    <string name="qr_box_name_hint">e.g. Winter Clothes Box</string>
+    <string name="qr_box_location">Box Location</string>
+    <string name="qr_boxes_empty_title">No QR storage boxes yet</string>
+    <string name="qr_boxes_empty_desc">Create a box to generate a privacy-safe QR label containing only a unique ID.</string>
+    <string name="qr_camera_permission_title">Camera Permission Needed</string>
+    <string name="qr_camera_permission_desc">Grant camera permission to scan QR labels and take item photographs.</string>
+    <string name="qr_scan_hint">Point camera at a SpotIt QR box label</string>
+    <string name="qr_invalid_code">This is not a valid SpotIt QR code.</string>
+    <string name="qr_unknown_box">No storage box or item matches this QR ID on this device.</string>
+    <string name="qr_delete_box_title">Delete storage box?</string>
+    <string name="qr_delete_box_message">Items inside \"%1$s\" will stay safe and simply be unlinked from this box.</string>
+    <string name="qr_print_label">Share / Print Label</string>
+    <string name="qr_id_caption">Label ID: %1$s</string>
+    <string name="qr_items_inside">Items Inside This Box</string>
+
+    <!-- Reminders -->
+    <string name="reminders_title">Reminders</string>
+    <string name="reminders_add">New Reminder</string>
+    <string name="reminders_edit">Edit Reminder</string>
+    <string name="reminders_field_title">Reminder Title</string>
+    <string name="reminders_field_item">Linked Item (Optional)</string>
+    <string name="reminders_field_type">Reminder Type</string>
+    <string name="reminders_type_borrowed">Borrowed Item</string>
+    <string name="reminders_type_document">Document Expiry</string>
+    <string name="reminders_type_warranty">Warranty Expiry</string>
+    <string name="reminders_type_check">Periodic Check</string>
+    <string name="reminders_date_label">Reminder Date</string>
+    <string name="reminders_time_label">Time</string>
+    <string name="reminders_empty_title">No reminders scheduled</string>
+    <string name="reminders_empty_desc">Set optional reminders for borrowed items, document renewals, or warranties.</string>
+    <string name="reminders_active">Upcoming</string>
+    <string name="reminders_completed">Completed</string>
+    <string name="reminders_mark_done">Complete</string>
+    <string name="reminders_dismiss">Dismiss</string>
+    <string name="reminders_notification_permission">Enable notifications to receive reminder alerts on time.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_general">General</string>
+    <string name="settings_section_data">Backup &amp; Sync</string>
+    <string name="settings_section_privacy">Privacy &amp; About</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_notifications">Reminder Notifications</string>
+    <string name="settings_notifications_desc">Allow local scheduled reminder alerts</string>
+    <string name="settings_sync_enabled">Cloud Backup &amp; Sync</string>
+    <string name="settings_sync_desc">Optional sync to your Express server. Core app always works offline.</string>
+    <string name="settings_server_url">Server URL</string>
+    <string name="settings_sync_status">Sync Status</string>
+    <string name="settings_last_synced">Last synced: %1$s</string>
+    <string name="settings_never_synced">Never synced</string>
+    <string name="settings_fcm_status">Push Notifications (FCM)</string>
+    <string name="settings_fcm_not_configured">Not configured (add google-services.json)</string>
+    <string name="settings_fcm_ready">Configured</string>
+    <string name="settings_fcm_ready_body">Firebase Cloud Messaging is configured for this build. When Cloud Sync is enabled, device tokens are registered with your backend for optional remote sync and shared-storage alerts. Local reminders work independently.</string>
+    <string name="settings_fcm_setup_body">Firebase Cloud Messaging is optional. Local WorkManager reminders work 100% without it.\n\nTo enable FCM:\n1. Add google-services.json under app/.\n2. Apply the com.google.gms.google-services Gradle plugin.\n3. Rebuild SpotIt.</string>
+    <string name="settings_export_data">Export Data (JSON)</string>
+    <string name="settings_export_desc">Share a local backup file of your items, locations, boxes, and reminders.</string>
+    <string name="settings_privacy_info">Privacy Information</string>
+    <string name="settings_privacy_body">SpotIt is offline-first. Your items, photographs, and voice notes are stored privately on your device inside app-managed storage. Cloud sync is strictly optional and disabled by default. QR codes store only opaque unique IDs—never personal item descriptions.</string>
+    <string name="settings_delete_all">Delete All Personal Data</string>
+    <string name="settings_delete_all_title">Delete all SpotIt data?</string>
+    <string name="settings_delete_all_message">This will erase all items, photos, voice notes, locations, boxes, reminders, and search history from this device.</string>
+    <string name="settings_about">About SpotIt</string>
+    <string name="settings_about_body">SpotIt v%1$s\nPersonal Item Finder\n\nBuilt with Kotlin, Jetpack Compose, Material 3, Room, Hilt, CameraX, ML Kit, WorkManager, Retrofit, and DataStore.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_reminders_name">Item Reminders</string>
+    <string name="channel_reminders_desc">Local alerts for borrowed items, document expiry, and warranties</string>
+    <string name="channel_sync_name">Sync &amp; Shared Storage</string>
+    <string name="channel_sync_desc">Optional cloud backup and Firebase push updates</string>
+
+    <!-- Misc -->
+    <string name="sync_success">Synced %1$d items and %2$d locations</string>
+    <string name="sync_failed">Sync failed: %1$s</string>
+    <string name="sync_offline">You are offline. Local changes are safe and will sync later.</string>
+    <string name="data_deleted_toast">All local data has been cleared.</string>
+    <string name="export_success">Backup file ready to share.</string>
+    <string name="export_failed">Failed to export data.</string>
+    <string name="photo_permission_denied">Camera permission denied. You can still select a photo from your gallery.</string>
+</resources>

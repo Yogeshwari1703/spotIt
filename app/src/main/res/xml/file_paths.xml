@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="item_images"
+        path="item_images/" />
+    <files-path
+        name="qr_codes"
+        path="qr_codes/" />
+    <cache-path
+        name="shared_exports"
+        path="exports/" />
+</paths>

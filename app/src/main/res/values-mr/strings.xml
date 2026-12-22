@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpotIt</string>
+    <string name="app_tagline">महत्त्वाच्या वस्तू कधीच हरवू नका.</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_items">माझ्या वस्तू</string>
+    <string name="nav_locations">ठिकाणे</string>
+    <string name="nav_reminders">स्मरणपत्रे</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">जतन करा</string>
+    <string name="action_cancel">रद्द करा</string>
+    <string name="action_delete">हटवा</string>
+    <string name="action_edit">संपादित करा</string>
+    <string name="action_add">जोडा</string>
+    <string name="action_skip">वगळा</string>
+    <string name="action_next">पुढे</string>
+    <string name="action_get_started">सुरू करा</string>
+    <string name="action_retry">पुन्हा प्रयत्न करा</string>
+    <string name="action_close">बंद करा</string>
+    <string name="action_confirm">पुष्टी करा</string>
+    <string name="action_share">शेअर करा</string>
+    <string name="action_back">मागे</string>
+    <string name="action_clear">साफ करा</string>
+    <string name="action_done">पूर्ण</string>
+    <string name="action_move">हलवा</string>
+    <string name="action_open_settings">सेटिंग्ज उघडा</string>
+    <string name="action_sync_now">आता सिंक करा</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">प्रत्येक वस्तूची नेमकी जागा लक्षात ठेवा</string>
+    <string name="onboarding_desc_1">पासपोर्ट, चार्जर, किल्ल्या, औषधे आणि कपडे फोटो व अचूक ठिकाणासह जतन करा.</string>
+    <string name="onboarding_title_2">टप्प्याटप्प्याने ठिकाणे तयार करा</string>
+    <string name="onboarding_desc_2">बेडरूम → कपाट → वरचा ड्रॉवर याप्रमाणे रचना करा म्हणजे वस्तू लगेच सापडतील.</string>
+    <string name="onboarding_title_3">ऑफलाइन व्हॉइस नोट जोडा</string>
+    <string name="onboarding_desc_3">फोटो किंवा वर्णनाशिवायही कोणत्याही वस्तूसाठी झटपट व्हॉइस नोट रेकॉर्ड करा—पूर्णपणे ऑफलाइन.</string>
+    <string name="onboarding_title_4">स्मार्ट QR बॉक्स लेबल</string>
+    <string name="onboarding_desc_4">स्टोरेज बॉक्ससाठी QR लेबल तयार करा आणि स्कॅन करून आतल्या सर्व वस्तू पहा.</string>
+
+    <!-- Home -->
+    <string name="greeting_morning">सुप्रभात</string>
+    <string name="greeting_afternoon">नमस्कार</string>
+    <string name="greeting_evening">शुभ संध्याकाळ</string>
+    <string name="home_search_hint">वस्तू, ठिकाणे, टॅग शोधा…</string>
+    <string name="home_stat_items">एकूण वस्तू</string>
+    <string name="home_stat_categories">श्रेण्या</string>
+    <string name="home_stat_boxes">QR बॉक्स</string>
+    <string name="home_quick_add">वस्तू जोडा</string>
+    <string name="home_scan_qr">QR स्कॅन करा</string>
+    <string name="home_recent_items">अलीकडे जोडलेल्या</string>
+    <string name="home_frequent_items">वारंवार पाहिलेल्या</string>
+    <string name="home_browse_categories">श्रेणीनुसार पहा</string>
+    <string name="home_recent_locations">अलीकडील ठिकाणे</string>
+    <string name="home_empty_title">तुमची यादी रिकामी आहे</string>
+    <string name="home_empty_desc">\"वस्तू जोडा\" वर टॅप करून तुमची पहिली वस्तू—पासपोर्ट, किल्ली किंवा चार्जर—जतन करा.</string>
+    <string name="home_see_all">सर्व पहा</string>
+    <string name="home_pending_sync">%1$d सिंक बाकी</string>
+    <string name="home_offline_badge">ऑफलाइन सज्ज</string>
+
+    <!-- Items -->
+    <string name="items_title">माझ्या वस्तू</string>
+    <string name="items_empty_title">कोणत्याही वस्तू आढळल्या नाहीत</string>
+    <string name="items_empty_desc">दुसरा फिल्टर वापरा किंवा नवीन वस्तू जोडा.</string>
+    <string name="items_add_title">वस्तू जोडा</string>
+    <string name="items_edit_title">वस्तू संपादित करा</string>
+    <string name="items_field_name">वस्तूचे नाव *</string>
+    <string name="items_field_name_hint">उदा. पासपोर्ट, चार्जर</string>
+    <string name="items_field_category">श्रेणी *</string>
+    <string name="items_field_location">साठवणूक ठिकाण</string>
+    <string name="items_field_box">स्टोरेज बॉक्स (ऐच्छिक)</string>
+    <string name="items_field_description">वर्णन (ऐच्छिक)</string>
+    <string name="items_field_description_hint">उदा. निळ्या फोल्डरमध्ये ठेवले आहे</string>
+    <string name="items_field_tags">टॅग (स्वल्पविरामाने वेगळे करा)</string>
+    <string name="items_field_tags_hint">प्रवास, ओळख, महत्त्वाचे</string>
+    <string name="items_photos_section">फोटो (ऐच्छिक)</string>
+    <string name="items_take_photo">फोटो काढा</string>
+    <string name="items_pick_photo">फोटो निवडा</string>
+    <string name="items_new_category">+ नवीन श्रेणी</string>
+    <string name="items_no_location">ठिकाण निवडलेले नाही</string>
+    <string name="items_no_box">काहीही नाही</string>
+    <string name="items_error_name_required">कृपया वस्तूचे नाव टाका.</string>
+    <string name="items_error_category_required">कृपया श्रेणी निवडा.</string>
+    <string name="items_delete_title">वस्तू हटवायची का?</string>
+    <string name="items_delete_message">\"%1$s\" आणि तिचे फोटो व व्हॉइस नोट कायमचे हटवले जातील.</string>
+    <string name="items_detail_title">वस्तूचा तपशील</string>
+    <string name="items_date_added">जोडल्याची तारीख</string>
+    <string name="items_last_updated">शेवटचे अद्यतन</string>
+    <string name="items_location_path">साठवणूक ठिकाण</string>
+    <string name="items_tags_label">टॅग</string>
+    <string name="items_qr_label">वस्तू QR कोड</string>
+    <string name="items_no_description">अद्याप कोणतेही वर्णन जोडलेले नाही.</string>
+    <string name="items_voice_note_only_hint">तुम्ही फक्त नाव आणि व्हॉइस नोटसहही वस्तू जतन करू शकता—फोटो आणि वर्णन ऐच्छिक आहेत.</string>
+    <string name="items_move_item">ठिकाण बदला</string>
+    <string name="items_set_reminder">स्मरणपत्र जोडा</string>
+
+    <!-- Voice Notes -->
+    <string name="voice_notes_section">व्हॉइस नोट्स</string>
+    <string name="voice_note_record">व्हॉइस नोट रेकॉर्ड करा</string>
+    <string name="voice_note_recording">रेकॉर्डिंग…</string>
+    <string name="voice_note_stop">थांबवा</string>
+    <string name="voice_note_save">नोट जतन करा</string>
+    <string name="voice_note_discard">रद्द करा</string>
+    <string name="voice_note_play">प्ले करा</string>
+    <string name="voice_note_pause">थांबवा</string>
+    <string name="voice_note_delete_title">व्हॉइस नोट हटवायची का?</string>
+    <string name="voice_note_delete_message">हे ऑडिओ रेकॉर्डिंग तुमच्या डिव्हाइसवरून कायमचे हटवले जाईल.</string>
+    <string name="voice_note_empty">कोणतीही व्हॉइस नोट जोडलेली नाही.</string>
+    <string name="voice_note_permission_title">मायक्रोफोन परवानगी आवश्यक</string>
+    <string name="voice_note_permission_desc">ऑफलाइन व्हॉइस नोट रेकॉर्ड करण्यासाठी मायक्रोफोन परवानगी द्या. रेकॉर्डिंग या डिव्हाइसवर खाजगीरीत्या जतन राहतात.</string>
+    <string name="voice_note_error_start">रेकॉर्डिंग सुरू करता आले नाही. पुन्हा प्रयत्न करा.</string>
+    <string name="voice_note_error_play">ही ऑडिओ फाइल प्ले करता आली नाही.</string>
+    <string name="voice_note_label">व्हॉइस नोट %1$d</string>
+    <string name="voice_note_saved">व्हॉइस नोट जोडली गेली</string>
+    <string name="voice_note_pending">वस्तूसोबत जतन करण्यासाठी तयार</string>
+    <string name="voice_note_title_hint">ऐच्छिक नोट शीर्षक</string>
+
+    <!-- Categories -->
+    <string name="category_add_title">नवीन श्रेणी तयार करा</string>
+    <string name="category_name_label">श्रेणीचे नाव</string>
+    <string name="category_exists_error">ही श्रेणी आधीच अस्तित्वात आहे.</string>
+    <string name="category_all">सर्व</string>
+
+    <!-- Locations -->
+    <string name="locations_title">साठवणूक ठिकाणे</string>
+    <string name="locations_add">ठिकाण जोडा</string>
+    <string name="locations_edit">ठिकाण संपादित करा</string>
+    <string name="locations_name_label">ठिकाणाचे नाव</string>
+    <string name="locations_parent_label">मुख्य ठिकाण (ऐच्छिक)</string>
+    <string name="locations_root_option">काहीही नाही (वरचा स्तर)</string>
+    <string name="locations_empty_title">अद्याप कोणतेही ठिकाण नाही</string>
+    <string name="locations_empty_desc">वस्तू व्यवस्थित ठेवण्यासाठी घर → बेडरूम → कपाट अशी ठिकाणे तयार करा.</string>
+    <string name="locations_delete_title">ठिकाण हटवायचे का?</string>
+    <string name="locations_delete_message">\"%1$s\" मधील वस्तू हटवल्या जाणार नाहीत; फक्त त्यांचे ठिकाण काढले जाईल.</string>
+    <string name="locations_circular_error">कोणतेही ठिकाण स्वतःच्या किंवा उप-ठिकाणाच्या आत ठेवता येत नाही.</string>
+    <string name="locations_items_count">%1$d वस्तू</string>
+    <string name="locations_sublocations_label">उप-ठिकाणे</string>
+    <string name="locations_items_here">येथे ठेवलेल्या वस्तू</string>
+    <string name="locations_empty_items">या ठिकाणी अद्याप कोणतीही वस्तू नाही.</string>
+    <string name="locations_qr_boxes_action">स्टोरेज बॉक्स आणि QR</string>
+
+    <!-- Search -->
+    <string name="search_title">शोध</string>
+    <string name="search_hint">नाव, श्रेणी, ठिकाण, टॅग शोधा…</string>
+    <string name="search_recent">अलीकडील शोध</string>
+    <string name="search_clear_history">इतिहास साफ करा</string>
+    <string name="search_suggestions">सूचना</string>
+    <string name="search_sort_newest">नवीनतम प्रथम</string>
+    <string name="search_sort_oldest">जुने प्रथम</string>
+    <string name="search_sort_name_asc">नाव (A–Z)</string>
+    <string name="search_sort_name_desc">नाव (Z–A)</string>
+    <string name="search_filter_category">श्रेणी</string>
+    <string name="search_filter_location">ठिकाण</string>
+    <string name="search_no_results">जुळणाऱ्या वस्तू सापडल्या नाहीत</string>
+    <string name="search_no_results_desc">शोध पूर्णपणे ऑफलाइन काम करतो.</string>
+
+    <!-- QR -->
+    <string name="qr_boxes_title">QR स्टोरेज बॉक्स</string>
+    <string name="qr_scan_title">QR लेबल स्कॅन करा</string>
+    <string name="qr_create_box">बॉक्स तयार करा</string>
+    <string name="qr_box_name">बॉक्सचे नाव</string>
+    <string name="qr_box_name_hint">उदा. हिवाळ्याच्या कपड्यांचा बॉक्स</string>
+    <string name="qr_box_location">बॉक्सचे ठिकाण</string>
+    <string name="qr_boxes_empty_title">अद्याप कोणतेही QR बॉक्स नाहीत</string>
+    <string name="qr_boxes_empty_desc">सुरक्षित QR लेबलसाठी स्टोरेज बॉक्स तयार करा.</string>
+    <string name="qr_camera_permission_title">कॅमेरा परवानगी आवश्यक</string>
+    <string name="qr_camera_permission_desc">QR लेबल स्कॅन करण्यासाठी आणि फोटो काढण्यासाठी कॅमेरा परवानगी द्या.</string>
+    <string name="qr_scan_hint">SpotIt QR बॉक्स लेबलवर कॅमेरा धरा</string>
+    <string name="qr_invalid_code">हा वैध SpotIt QR कोड नाही.</string>
+    <string name="qr_unknown_box">या डिव्हाइसवर या QR ID शी जुळणारा बॉक्स किंवा वस्तू आढळली नाही.</string>
+    <string name="qr_delete_box_title">स्टोरेज बॉक्स हटवायचा का?</string>
+    <string name="qr_delete_box_message">\"%1$s\" मधील वस्तू सुरक्षित राहतील.</string>
+    <string name="qr_print_label">लेबल शेअर / प्रिंट करा</string>
+    <string name="qr_id_caption">लेबल ID: %1$s</string>
+    <string name="qr_items_inside">या बॉक्समधील वस्तू</string>
+
+    <!-- Reminders -->
+    <string name="reminders_title">स्मरणपत्रे</string>
+    <string name="reminders_add">नवीन स्मरणपत्र</string>
+    <string name="reminders_edit">स्मरणपत्र संपादित करा</string>
+    <string name="reminders_field_title">स्मरणपत्र शीर्षक</string>
+    <string name="reminders_field_item">संबंधित वस्तू (ऐच्छिक)</string>
+    <string name="reminders_field_type">स्मरणपत्र प्रकार</string>
+    <string name="reminders_type_borrowed">उसने घेतलेली वस्तू</string>
+    <string name="reminders_type_document">कागदपत्र कालबाह्यता</string>
+    <string name="reminders_type_warranty">वॉरंटी कालबाह्यता</string>
+    <string name="reminders_type_check">नियमित तपासणी</string>
+    <string name="reminders_date_label">तारीख</string>
+    <string name="reminders_time_label">वेळ</string>
+    <string name="reminders_empty_title">कोणतेही स्मरणपत्र नाही</string>
+    <string name="reminders_empty_desc">उसने घेतलेल्या वस्तू, कागदपत्रे किंवा वॉरंटीसाठी स्मरणपत्रे ठेवा.</string>
+    <string name="reminders_active">आगामी</string>
+    <string name="reminders_completed">पूर्ण</string>
+    <string name="reminders_mark_done">पूर्ण करा</string>
+    <string name="reminders_dismiss">रद्द करा</string>
+    <string name="reminders_notification_permission">वेळेवर सूचना मिळवण्यासाठी नोटिफिकेशन परवानगी चालू करा.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="settings_section_general">सामान्य</string>
+    <string name="settings_section_data">बॅकअप आणि सिंक</string>
+    <string name="settings_section_privacy">गोपनीयता आणि माहिती</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_theme">थीम</string>
+    <string name="settings_theme_system">सिस्टम डीफॉल्ट</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_notifications">स्मरणपत्र सूचना</string>
+    <string name="settings_notifications_desc">स्थानिक स्मरणपत्र अलर्टची परवानगी द्या</string>
+    <string name="settings_sync_enabled">क्लाउड बॅकअप आणि सिंक</string>
+    <string name="settings_sync_desc">ऐच्छिक सर्व्हर सिंक. मूळ अ‍ॅप नेहमी ऑफलाइन चालते.</string>
+    <string name="settings_server_url">सर्व्हर URL</string>
+    <string name="settings_sync_status">सिंक स्थिती</string>
+    <string name="settings_last_synced">शेवटचे सिंक: %1$s</string>
+    <string name="settings_never_synced">कधीही सिंक झालेले नाही</string>
+    <string name="settings_fcm_status">पुश सूचना (FCM)</string>
+    <string name="settings_fcm_not_configured">कॉन्फिगर केलेले नाही (google-services.json जोडा)</string>
+    <string name="settings_fcm_ready">कॉन्फिगर केलेले</string>
+    <string name="settings_fcm_ready_body">या बिल्डसाठी Firebase Cloud Messaging कॉन्फिगर केलेले आहे. क्लाउड सिंक चालू केल्यावर डिव्हाइस टोकन सर्व्हरवर नोंदवले जाते. स्थानिक स्मरणपत्रे स्वतंत्रपणे काम करतात.</string>
+    <string name="settings_fcm_setup_body">Firebase Cloud Messaging ऐच्छिक आहे. स्थानिक WorkManager स्मरणपत्रे त्याशिवाय पूर्णपणे चालतात.\n\nFCM सुरू करण्यासाठी:\n1. app/ मध्ये google-services.json ठेवा.\n2. com.google.gms.google-services प्लगइन जोडा.\n3. अ‍ॅप पुन्हा बिल्ड करा.</string>
+    <string name="settings_export_data">डेटा एक्सपोर्ट करा (JSON)</string>
+    <string name="settings_export_desc">सर्व वस्तू आणि ठिकाणांचा स्थानिक बॅकअप शेअर करा.</string>
+    <string name="settings_privacy_info">गोपनीयता माहिती</string>
+    <string name="settings_privacy_body">SpotIt ऑफलाइन-फर्स्ट आहे. तुमच्या वस्तू, फोटो आणि व्हॉइस नोट डिव्हाइसवर खाजगीरीत्या जतन राहतात.</string>
+    <string name="settings_delete_all">सर्व वैयक्तिक डेटा हटवा</string>
+    <string name="settings_delete_all_title">SpotIt चा सर्व डेटा हटवायचा का?</string>
+    <string name="settings_delete_all_message">सर्व वस्तू, फोटो, व्हॉइस नोट, ठिकाणे, बॉक्स आणि स्मरणपत्रे कायमची हटवली जातील.</string>
+    <string name="settings_about">SpotIt बद्दल</string>
+    <string name="settings_about_body">SpotIt v%1$s\nवैयक्तिक वस्तू शोधक\n\nKotlin, Jetpack Compose, Material 3, Room, Hilt, CameraX, ML Kit, WorkManager, Retrofit आणि DataStore सह तयार.</string>
+
+    <!-- Notification Channels -->
+    <string name="channel_reminders_name">वस्तू स्मरणपत्रे</string>
+    <string name="channel_reminders_desc">उसने वस्तू, कागदपत्रे आणि वॉरंटीसाठी स्थानिक अलर्ट</string>
+    <string name="channel_sync_name">सिंक आणि सामायिक स्टोरेज</string>
+    <string name="channel_sync_desc">ऐच्छिक क्लाउड बॅकअप आणि Firebase पुश अद्यतने</string>
+
+    <!-- Misc -->
+    <string name="sync_success">%1$d वस्तू आणि %2$d ठिकाणे सिंक झाली</string>
+    <string name="sync_failed">सिंक अयशस्वी: %1$s</string>
+    <string name="sync_offline">तुम्ही ऑफलाइन आहात. स्थानिक डेटा सुरक्षित आहे.</string>
+    <string name="data_deleted_toast">सर्व स्थानिक डेटा साफ केला गेला.</string>
+    <string name="export_success">बॅकअप फाइल शेअर करण्यासाठी तयार आहे.</string>
+    <string name="export_failed">डेटा एक्सपोर्ट अयशस्वी.</string>
+    <string name="photo_permission_denied">कॅमेरा परवानगी नाकारली. तुम्ही गॅलरीतून फोटो निवडू शकता.</string>
+</resources>

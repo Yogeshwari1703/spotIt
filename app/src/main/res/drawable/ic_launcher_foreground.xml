@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer location pin / rounded tag shape -->
+    <path
+        android:fillColor="#FAF8F3"
+        android:pathData="M54,24C41.85,24 32,33.85 32,46c0,14.5 18.2,33.8 20.4,36.1a2.2,2.2 0 0,0 3.2,0C57.8,79.8 76,60.5 76,46C76,33.85 66.15,24 54,24z" />
+    <!-- Inner deep-green magnifying/dot accent -->
+    <path
+        android:fillColor="#1B4D3E"
+        android:pathData="M54,36a10,10 0 1,0 0,20a10,10 0 1,0 0,-20z" />
+    <path
+        android:fillColor="#D4A359"
+        android:pathData="M54,41a5,5 0 1,0 0,10a5,5 0 1,0 0,-10z" />
+</vector>
