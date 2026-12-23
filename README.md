@@ -222,9 +222,9 @@ Covers health check, locations sync, items sync, timestamp conflict detection, r
 
 ---
 
-## Known Limitations
+<!-- ## Known Limitations
 
 - **FCM push notifications** require adding your own Firebase project's `app/google-services.json` and applying the Google Services plugin (not bundled to avoid committing credentials).
 - **Binary media sync**: Item photos and voice note audio files remain strictly in app-private internal storage and are not uploaded as multipart blobs to the optional Express server.
 - **On-device instrumentation tests / screenshots**: No running emulator was attached during automated build verification; `connectedDebugAndroidTest` is ready to run once an AVD or device is connected.
-- **Room migrations**: Version is `1` with `exportSchema = true` and `DatabaseMigrations.ALL_MIGRATIONS` wired without destructive fallback; add explicit `Migration(1, 2)` entries when changing schema in future versions.
+- **Room migrations**: Version is `1` with `exportSchema = true` and `DatabaseMigrations.ALL_MIGRATIONS` wired without destructive fallback; add explicit `Migration(1, 2)` entries when changing schema in future versions. -->
